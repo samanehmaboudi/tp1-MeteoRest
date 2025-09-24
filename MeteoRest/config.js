@@ -1,8 +1,6 @@
-// config.js
-const dotenv = require('dotenv');
-dotenv.config();
+require('dotenv').config();
 
 module.exports = {
-  PORT: process.env.PORT || 3000,
-  API_KEY: process.env.API_KEY
+  API_KEY: process.env.API_KEY,
+  PORT: process.env.PORT || 3000 
 };

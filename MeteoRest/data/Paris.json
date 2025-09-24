@@ -1,1 +1,45 @@
-{"coord":{"lon":2.3488,"lat":48.8534},"weather":[{"id":803,"main":"Clouds","description":"nuageux","icon":"04d"}],"base":"stations","main":{"temp":20.41,"feels_like":19.89,"temp_min":19.77,"temp_max":21.53,"pressure":1015,"humidity":53,"sea_level":1015,"grnd_level":1005},"visibility":10000,"wind":{"speed":8.23,"deg":250},"clouds":{"all":75},"dt":1757952455,"sys":{"type":2,"id":2012208,"country":"FR","sunrise":1757914037,"sunset":1757959475},"timezone":7200,"id":2988507,"name":"Paris","cod":200}
+{
+  "coord": {
+    "lon": 2.3488,
+    "lat": 48.8534
+  },
+  "weather": [
+    {
+      "id": 804,
+      "main": "Clouds",
+      "description": "couvert",
+      "icon": "04d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 10.48,
+    "feels_like": 10.04,
+    "temp_min": 9.88,
+    "temp_max": 11.16,
+    "pressure": 1021,
+    "humidity": 94,
+    "sea_level": 1021,
+    "grnd_level": 1012
+  },
+  "visibility": 9000,
+  "wind": {
+    "speed": 4.63,
+    "deg": 20
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1758728881,
+  "sys": {
+    "type": 1,
+    "id": 6550,
+    "country": "FR",
+    "sunrise": 1758692399,
+    "sunset": 1758735915
+  },
+  "timezone": 7200,
+  "id": 2988507,
+  "name": "Paris",
+  "cod": 200
+}
